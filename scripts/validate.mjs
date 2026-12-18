@@ -10,9 +10,22 @@ const WISHLIST_PATH = path.join(BOOKS_DIR, 'wishlist.json');
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const IMAGE_EXT_RE = /\.(?:jpe?g|png|webp|avif|gif|svg)$/i;
 
 function isNonEmptyString(val) {
   return typeof val === 'string' && val.trim().length > 0;
+}
+
+function isValidHttpsImageUrl(val) {
+  if (!isNonEmptyString(val)) return false;
+  try {
+    const parsed = new URL(val.trim());
+    if (parsed.protocol !== 'https:') return false;
+    if (!parsed.hostname) return false;
+    return IMAGE_EXT_RE.test(parsed.pathname);
+  } catch {
+    return false;
+  }
 }
 
 function countReadingChars(book) {
@@ -151,6 +164,45 @@ export function loadAndValidateBooks() {
 
     if (typeof book.readMinutes !== 'number' || !Number.isInteger(book.readMinutes) || book.readMinutes < 4 || book.readMinutes > 20) {
       errors.push(`${label}: readMinutes 必须是 4–20 之间的整数`);
+    }
+
+    // Cover illustration (required HTTPS image URL)
+    if (!isValidHttpsImageUrl(book.coverImage)) {
+      errors.push(`${label}: coverImage 必须为有效的 HTTPS 图片 URL（如 https://img.aihes.dev/book/...jpg）`);
+    }
+    if (book.coverAlt !== undefined && !isNonEmptyString(book.coverAlt)) {
+      errors.push(`${label}: coverAlt 若提供则必须为非空字符串`);
+    }
+    if (book.coverCaption !== undefined && !isNonEmptyString(book.coverCaption)) {
+      errors.push(`${label}: coverCaption 若提供则必须为非空字符串`);
+    }
+
+    // Optional inline visuals (visuals / inlineImages)
+    const inlineVisuals = book.visuals ?? book.inlineImages;
+    if (inlineVisuals !== undefined) {
+      const fieldName = book.visuals !== undefined ? 'visuals' : 'inlineImages';
+      if (!Array.isArray(inlineVisuals)) {
+        errors.push(`${label}: ${fieldName} 必须为数组`);
+      } else {
+        inlineVisuals.forEach((vis, i) => {
+          const imgUrl = vis?.url ?? vis?.src;
+          if (!isValidHttpsImageUrl(imgUrl)) {
+            errors.push(`${label}: ${fieldName}[${i}].url 必须为有效的 HTTPS 图片 URL`);
+          }
+          if (vis?.alt !== undefined && !isNonEmptyString(vis.alt)) {
+            errors.push(`${label}: ${fieldName}[${i}].alt 若提供则必须为非空字符串`);
+          }
+          if (vis?.caption !== undefined && !isNonEmptyString(vis.caption)) {
+            errors.push(`${label}: ${fieldName}[${i}].caption 若提供则必须为非空字符串`);
+          }
+          if (
+            vis?.afterChapter !== undefined &&
+            (!Number.isInteger(vis.afterChapter) || vis.afterChapter < 1 || vis.afterChapter > 4)
+          ) {
+            errors.push(`${label}: ${fieldName}[${i}].afterChapter 必须为 1–4 之间的整数`);
+          }
+        });
+      }
     }
 
     // Core chapters: strictly 4 structured sections

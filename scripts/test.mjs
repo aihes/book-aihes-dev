@@ -83,11 +83,15 @@ function run() {
   const indexHtml = readDist('index.html');
   checkHtml('index.html', indexHtml);
   assert.ok(indexHtml.includes(`《${books[0].title}》`), 'index.html 未展示最新置顶书籍');
+  assert.ok(indexHtml.includes(books[0].coverImage), 'index.html Hero 缺少封面配图');
   assert.ok(indexHtml.includes('data-filter-unread'), 'index.html 缺少「仅看未读」筛选');
   assert.ok(indexHtml.includes('id="book-search"'), 'index.html 缺少搜索框');
   assert.ok(indexHtml.includes('data-random-jump'), 'index.html 缺少随机跳读按钮');
   for (const catId of CATEGORY_IDS) {
     assert.ok(indexHtml.includes(`data-filter-cat="${catId}"`), `index.html 缺少分类筛选按钮: ${catId}`);
+  }
+  for (const book of books) {
+    assert.ok(indexHtml.includes(book.coverImage), `index.html 书单卡片缺少 ${book.slug} 的封面配图`);
   }
 
   const notFoundHtml = readDist('404.html');
@@ -99,6 +103,9 @@ function run() {
     const html = readDist(rel);
     checkHtml(rel, html);
     assert.ok(html.includes(`《${book.title}》`), `${rel}: 缺少书名`);
+    assert.ok(html.includes(book.coverImage), `${rel}: 缺少主题视觉头图`);
+    assert.ok(html.includes('class="reading-sidebar"'), `${rel}: 缺少桌面端粘性目录侧栏`);
+    assert.ok(html.includes('id="mobile-toc"'), `${rel}: 缺少移动端折叠目录`);
     assert.ok(html.includes('reading-progress-bar'), `${rel}: 缺少顶部阅读进度条`);
     assert.ok(html.includes('data-font-toggle'), `${rel}: 缺少字号切换`);
     assert.ok(html.includes('data-toggle-read'), `${rel}: 缺少已读标记按钮`);
@@ -123,6 +130,9 @@ function run() {
   assert.equal(apiJson.latestDate, books[0].date, 'api/books.json latestDate 不一致');
   assert.equal(apiJson.categories.length, 8, 'api/books.json 必须包含 8 大分类统计');
   assert.equal(apiJson.books.length, books.length, 'api/books.json books 数组长度不一致');
+  for (const item of apiJson.books) {
+    assert.match(item.coverImage || '', /^https:\/\//i, `api/books.json 缺少有效的 coverImage: ${item.slug}`);
+  }
 
   // 6. Check sitemap.xml & robots.txt
   const sitemap = readDist('sitemap.xml');

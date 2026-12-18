@@ -371,6 +371,60 @@
       );
       updateProgress();
     }
+
+    // Sticky TOC scroll-spy & mobile TOC auto-collapse
+    const tocLinks = Array.from(document.querySelectorAll('[data-toc-link]'));
+    const mobileToc = document.getElementById('mobile-toc');
+    if (mobileToc) {
+      mobileToc.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileToc.open = false;
+        });
+      });
+    }
+
+    if (tocLinks.length > 0) {
+      const targetIds = Array.from(
+        new Set(tocLinks.map((a) => a.getAttribute('data-toc-link')).filter(Boolean))
+      );
+      const targets = targetIds
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      const setActiveToc = (activeId) => {
+        tocLinks.forEach((link) => {
+          const isActive = link.getAttribute('data-toc-link') === activeId;
+          link.classList.toggle('is-active', isActive);
+          if (isActive) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      if (targets.length > 0 && 'IntersectionObserver' in window) {
+        const visibleSet = new Set();
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                visibleSet.add(entry.target.id);
+              } else {
+                visibleSet.delete(entry.target.id);
+              }
+            });
+            if (visibleSet.size > 0) {
+              const firstVisible = targets.find((el) => visibleSet.has(el.id));
+              if (firstVisible) setActiveToc(firstVisible.id);
+            }
+          },
+          { rootMargin: '-84px 0px -60% 0px', threshold: 0.01 }
+        );
+        targets.forEach((el) => observer.observe(el));
+        setActiveToc(targets[0].id);
+      }
+    }
   }
 
   initTheme();
