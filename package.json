@@ -1,0 +1,14 @@
+{
+  "name": "book-aihes-dev",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "每日一书（book.aihes.dev）— 跳出 AI 信息茧房的个人跨学科中文精读书库",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs",
+    "dev": "npx wrangler dev",
+    "deploy": "node scripts/validate.mjs && node scripts/build.mjs && node scripts/test.mjs && env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY -u ALL_PROXY -u all_proxy NODE_OPTIONS=\"--no-network-family-autoselection --dns-result-order=ipv4first\" npx wrangler deploy"
+  }
+}

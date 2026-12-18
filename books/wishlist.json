@@ -1,0 +1,11 @@
+{
+  "_comment": "自定义想读书单/方向队列。每日 06:30 自动精读任务优先从 items 队首取书；当 items 为空数组 [] 时，自动按 8 大非 AI 分类轮换最久未更新的方向。",
+  "schema": {
+    "title": "必填，想读的书名（或具体主题方向），例如：《乡土中国》",
+    "author": "可选，作者名，例如：费孝通",
+    "category": "可选，8 大非 AI 分类枚举之一：history | economics | psychology | biography | science | literature | philosophy | design",
+    "reason": "可选，为什么想读这本书 / 希望补上哪块认知盲区",
+    "addedAt": "可选，加入队列日期（YYYY-MM-DD）"
+  },
+  "items": []
+}
