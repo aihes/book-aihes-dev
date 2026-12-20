@@ -1,11 +1,205 @@
 {
-  "_comment": "自定义想读书单/方向队列。每日 06:30 自动精读任务优先从 items 队首取书；当 items 为空数组 [] 时，自动按 8 大非 AI 分类轮换最久未更新的方向。",
+  "_comment": "自定义想读书单/方向队列（含社区口碑榜单精选）。每日 06:30 自动精读任务优先从 items 队首取书，发布后移出队列并同步更新 READING_LIST.md 推送至 GitHub；当队列剩余 ≤ 3 本时自动从豆瓣 Top 250 / Hacker News / Reddit / Goodreads / 微信读书等社区高口碑书单按 8 大非 AI 分类补齐。",
   "schema": {
     "title": "必填，想读的书名（或具体主题方向），例如：《乡土中国》",
     "author": "可选，作者名，例如：费孝通",
     "category": "可选，8 大非 AI 分类枚举之一：history | economics | psychology | biography | science | literature | philosophy | design",
+    "source": "可选，推荐来源榜单，例如：豆瓣读书 Top 250 / Hacker News / Reddit r/books",
     "reason": "可选，为什么想读这本书 / 希望补上哪块认知盲区",
     "addedAt": "可选，加入队列日期（YYYY-MM-DD）"
   },
-  "items": []
+  "items": [
+    {
+      "title": "三体",
+      "author": "刘慈欣",
+      "category": "literature",
+      "source": "豆瓣读书 Top 250 / Goodreads / 微信读书神作榜",
+      "reason": "用宇宙尺度的黑暗森林与降维打击，把思考习惯猛地拽出日常屏幕与短期热点",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "你当像鸟飞往你的山",
+      "author": "塔拉·韦斯特弗",
+      "category": "biography",
+      "source": "Reddit r/books & r/NonFictionBooks 常青高票 / Goodreads / 豆瓣高分",
+      "reason": "爱达荷大山极端原生家庭出走、靠自学考入剑桥的真实回忆录，重新审视教育与自我重塑",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "活出生命的意义",
+      "author": "维克多·E·弗兰克尔",
+      "category": "psychology",
+      "source": "Hacker News 历史高赞 / Reddit & Goodreads 常青榜 / 豆瓣 Top 250",
+      "reason": "纳粹集中营幸存心理学家亲述人在极端剥夺里如何守住内在选择与意义坐标",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "乡土中国",
+      "author": "费孝通",
+      "category": "economics",
+      "source": "豆瓣读书 Top 250 / 微信读书神作榜",
+      "reason": "薄而极透的社会学奠基经典，看清中国基层社会的「差序格局」、熟人信任与礼治秩序",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "人类简史：从动物到上帝",
+      "author": "尤瓦尔·赫拉利",
+      "category": "history",
+      "source": "Hacker News 历史高赞 / Reddit r/books / 豆瓣 Top 250",
+      "reason": "用「共同想象的虚构秩序」串联货币、法律、帝国与智人协作网络",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "万物简史",
+      "author": "比尔·布莱森",
+      "category": "science",
+      "source": "Hacker News 历史高赞 / Reddit r/NonFictionBooks / 豆瓣 Top 250",
+      "reason": "极幽默的科学史漫游：科学家们当年到底靠什么土办法量出地球重量与宇宙年龄",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "设计中的设计",
+      "author": "原研哉",
+      "category": "design",
+      "source": "豆瓣高分设计经典 / 微信读书设计神作榜",
+      "reason": "无印良品艺术总监聊「日常再设计」「白」与克制感官的东方器物观",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "沉思录",
+      "author": "马可·奥勒留",
+      "category": "philosophy",
+      "source": "Reddit 哲学常青榜 / Goodreads / 豆瓣高分",
+      "reason": "罗马皇帝深夜写给自己的私人札记，两千年前最冷静的自我校准笔记",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "1984",
+      "author": "乔治·奥威尔",
+      "category": "literature",
+      "source": "豆瓣读书 Top 250 / Goodreads / Reddit 常青经典",
+      "reason": "语言怎样被改写、事实怎样被抹平，以及个体独立判断为何脆弱又珍贵",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "人类群星闪耀时",
+      "author": "斯蒂芬·茨威格",
+      "category": "biography",
+      "source": "豆瓣读书 Top 250 / 微信读书高分经典",
+      "reason": "十四个改写人类史的命运瞬间特写：太平洋发现、滑铁卢一分钟、跨大西洋电缆",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "乌合之众：大众心理研究",
+      "author": "古斯塔夫·勒庞",
+      "category": "psychology",
+      "source": "豆瓣读书 Top 250 / 微信读书经典榜",
+      "reason": "为什么单独看都很理智的人，一凑进情绪高涨的群体就容易被口号瞬间带偏",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "穷查理宝典：查理·芒格智慧箴言录",
+      "author": "彼得·考夫曼 编",
+      "category": "economics",
+      "source": "Hacker News 高赞思维模型榜 / 豆瓣 Top 250 / 微信读书神作榜",
+      "reason": "跨学科多元思维模型、逆向思考与远离愚蠢的真实商业与投资判断课",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "中国历代政治得失",
+      "author": "钱穆",
+      "category": "history",
+      "source": "豆瓣读书 Top 250 / 微信读书高分历史",
+      "reason": "汉唐宋明清五朝政府、考试、赋税与兵役制度的对照讲义，看懂制度如何慢慢变形",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "黑天鹅：如何应对不可预知的未来",
+      "author": "纳西姆·尼古拉斯·塔勒布",
+      "category": "science",
+      "source": "Hacker News 历史最高赞书单 / Goodreads 非虚构经典",
+      "reason": "戳穿正态分布幻觉，讲透极端小概率事件为什么真正主导历史与市场",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "写给大家看的设计书",
+      "author": "罗宾·威廉姆斯",
+      "category": "design",
+      "source": "Goodreads & 豆瓣视觉设计常年高分",
+      "reason": "亲密性、对齐、重复、对比四大视觉原则，立刻治好排版杂乱的实操经典",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "沉默的大多数",
+      "author": "王小波",
+      "category": "philosophy",
+      "source": "豆瓣读书 Top 250 / 微信读书神作榜",
+      "reason": "用冷幽默与常识锋芒拆解盲从、教条与假大空的华语杂文巅峰",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "活着",
+      "author": "余华",
+      "category": "literature",
+      "source": "豆瓣读书 Top 250 前列 / 微信读书神作榜",
+      "reason": "剥掉所有宏大修辞，用普通人福贵的一生直面命运无常与活着的韧劲",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "坏血：一个硅谷巨头的秘密与谎言",
+      "author": "约翰·卡雷鲁",
+      "category": "biography",
+      "source": "Reddit r/NonFictionBooks 票选榜首 / Goodreads 年度非虚构",
+      "reason": "纪实写得像惊悚片：滴血验癌独角兽 Theranos 九十亿美元骗局的逐层剥皮",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "社会性动物",
+      "author": "艾略特·阿伦森",
+      "category": "psychology",
+      "source": "豆瓣心理学高分榜 / Reddit 推荐经典",
+      "reason": "从众、认知失调、偏见与说服：四十年社会心理学经典实验全景",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "毫无意义的工作",
+      "author": "大卫·格雷伯",
+      "category": "economics",
+      "source": "Hacker News & Reddit 热议非虚构 / 微信读书高分",
+      "reason": "为什么技术越来越省力，现代写字楼里却冒出越来越多连当事人自己都觉得没意义的岗位",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "叫魂：1768 年中国妖术大恐慌",
+      "author": "孔飞力",
+      "category": "history",
+      "source": "豆瓣历史高分神作 / 微信读书神作榜",
+      "reason": "乾隆盛世一场剪辫子谣言如何演变成全国政治风暴，看透官僚恐惧与基层焦虑",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "永生的海拉",
+      "author": "丽贝卡·斯克鲁特",
+      "category": "science",
+      "source": "Reddit r/NonFictionBooks 常年高票 / Goodreads 年度科学书",
+      "reason": "一位普通黑人女性的癌细胞撑起半个世纪医学突破，科学史与伦理交锋的震撼纪实",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "建筑：形式、空间和秩序",
+      "author": "弗朗西斯·D.K. 钦",
+      "category": "design",
+      "source": "Goodreads 建筑设计殿堂榜 / 豆瓣高分经典",
+      "reason": "用极简手绘拆解空间比例、动线、光影与秩序，换一双眼睛观察身边的建筑",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "哥德尔、艾舍尔、巴赫：集异璧之大成",
+      "author": "侯世达",
+      "category": "philosophy",
+      "source": "Hacker News 历史榜首神书 / 豆瓣高分",
+      "reason": "把数理逻辑、巴赫赋格与艾舍尔版画织成一团，追问符号系统如何生出自我指涉与意义",
+      "addedAt": "2026-12-21"
+    }
+  ]
 }
