@@ -1,5 +1,5 @@
 {
-  "_comment": "自定义想读书单/方向队列（含社区口碑榜单精选）。每日 06:30 自动精读任务优先从 items 队首取书，发布后移出队列并同步更新 READING_LIST.md 推送至 GitHub；当队列剩余 ≤ 3 本时自动从豆瓣 Top 250 / Hacker News / Reddit / Goodreads / 微信读书等社区高口碑书单按 8 大非 AI 分类补齐。",
+  "_comment": "自定义想读书单/全学科不交叉社区口碑待读队列（共 8 大非 AI 分类轮换）。每日 06:30 自动精读任务优先从 items 队首取书，发布后移出队列并同步更新 READING_LIST.md 推送至 GitHub；当队列剩余 ≤ 3 本时自动从豆瓣 Top 250 / Hacker News / Reddit / Goodreads / 微信读书 / 普利策 / Five Books 等社区高口碑榜单按 8 大非 AI 分类无重复补齐。",
   "schema": {
     "title": "必填，想读的书名（或具体主题方向），例如：《乡土中国》",
     "author": "可选，作者名，例如：费孝通",
@@ -199,6 +199,646 @@
       "category": "philosophy",
       "source": "Hacker News 历史榜首神书 / 豆瓣高分",
       "reason": "把数理逻辑、巴赫赋格与艾舍尔版画织成一团，追问符号系统如何生出自我指涉与意义",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "百年孤独",
+      "author": "加西亚·马尔克斯",
+      "category": "literature",
+      "source": "豆瓣读书 Top 250 / Goodreads",
+      "reason": "拉美魔幻现实主义巅峰：布恩迪亚家族七代人的孤寂、循环与历史宿命",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "厨房机密",
+      "author": "安东尼·波登",
+      "category": "biography",
+      "source": "Reddit r/NonFictionBooks 高票",
+      "reason": "纽约顶级餐厅后厨的真实江湖：手艺、纪律、混乱与餐饮业不为人知的真相",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "为什么要睡觉",
+      "author": "马修·沃克",
+      "category": "psychology",
+      "source": "Hacker News / Reddit / 豆瓣高分",
+      "reason": "睡眠神经科学全景：熬夜如何悄悄改写记忆巩固、免疫防线与情绪稳态",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "贫穷的本质",
+      "author": "阿比吉特·班纳吉 / 埃丝特·迪弗洛",
+      "category": "economics",
+      "source": "诺奖田野研究 / Hacker News / 豆瓣高分",
+      "reason": "深入全球贫困村落的随机对照实验：穷人为什么常做出外人看不懂的消费与储蓄决定",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "枪炮、病菌与钢铁",
+      "author": "贾雷德·戴蒙德",
+      "category": "history",
+      "source": "Hacker News / Reddit / 豆瓣 Top 250",
+      "reason": "为什么是欧亚大陆率先发展出农耕、文字与枪炮？一部跳出种族偏见的地理生态大史",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "时间简史",
+      "author": "史蒂芬·霍金",
+      "category": "science",
+      "source": "豆瓣读书 Top 250 / Goodreads",
+      "reason": "用几乎不带公式的语言聊大爆炸、黑洞蒸发与时间箭头，给普通人的宇宙尺度启蒙",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "艺术的故事",
+      "author": "E.H. 贡布里希",
+      "category": "design",
+      "source": "豆瓣读书 Top 250 / Goodreads 艺术史榜首",
+      "reason": "一句晦涩黑话都没有，从原始洞穴壁画一路讲到现代艺术的全球艺术史第一入门书",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "理想国",
+      "author": "柏拉图",
+      "category": "philosophy",
+      "source": "豆瓣高分 / Goodreads 哲学总源头",
+      "reason": "洞穴寓言、正义之辩与城邦构想：两千四百年西方哲学的几乎所有大问题都在这里埋下种子",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "围城",
+      "author": "钱锺书",
+      "category": "literature",
+      "source": "豆瓣读书 Top 250 / 微信读书神作榜",
+      "reason": "民国知识分子最尖酸也最传神的世态喜剧，看透体面背后的虚荣与围困",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "最好的告别",
+      "author": "阿图·葛文德",
+      "category": "biography",
+      "source": "Hacker News / Goodreads / 豆瓣高分",
+      "reason": "外科医生直面衰老、临终医疗与生命尊严，补上现代人最回避的一堂课",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "身体从未忘记",
+      "author": "巴塞尔·范德考克",
+      "category": "psychology",
+      "source": "Reddit r/NonFictionBooks 常青榜",
+      "reason": "精神科专家三十年临床研究：心理创伤如何刻进神经系统与身体记忆",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "国富论",
+      "author": "亚当·斯密",
+      "category": "economics",
+      "source": "经济学源头经典 / Goodreads",
+      "reason": "从一枚别针工厂的分工讲起，看清价格信号、专业化与市场协调如何养活大社会",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "全球通史",
+      "author": "L.S. 斯塔夫里阿诺斯",
+      "category": "history",
+      "source": "豆瓣读书 Top 250",
+      "reason": "打破西方中心视角，从全球文明碰撞交汇的高度通览人类从史前到现代的脉络",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "众病之王：癌症传",
+      "author": "悉达多·穆克吉",
+      "category": "science",
+      "source": "普利策奖 / Reddit / Hacker News / 豆瓣高分",
+      "reason": "写得像侦探史诗的医学传记：人类和癌症缠斗四千年的试错、惨败与突破",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "观看之道",
+      "author": "约翰·伯格",
+      "category": "design",
+      "source": "豆瓣高分 / Reddit 视觉文化必推",
+      "reason": "拆穿油画、摄影与商业广告里藏着的观看权力、占有欲与审美潜台词",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "论自由",
+      "author": "约翰·斯图亚特·密尔",
+      "category": "philosophy",
+      "source": "Hacker News / Five Books 必读经典",
+      "reason": "当大多数人的舆论压力比法律更沉重，个人言论、怪癖与独立试验的边界该划在哪里",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "悉达多",
+      "author": "赫尔曼·黑塞",
+      "category": "literature",
+      "source": "Goodreads / 豆瓣读书 Top 250",
+      "reason": "不靠听别人讲道理、只靠亲自走完富贵与苦行来认清自己的成长寓言",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "苏东坡传",
+      "author": "林语堂",
+      "category": "biography",
+      "source": "豆瓣读书 Top 250 / 微信读书高分",
+      "reason": "看中国最豁达的士大夫如何在屡遭贬谪的泥泞里照样写诗、做菜、修堤",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "心流：最优体验心理学",
+      "author": "米哈里·契克森米哈赖",
+      "category": "psychology",
+      "source": "Goodreads / 豆瓣高分",
+      "reason": "人为什么在全神贯注、难度刚好略高于能力时最快乐？拆解心流产生条件",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "大空头",
+      "author": "迈克尔·刘易斯",
+      "category": "economics",
+      "source": "Reddit / Hacker News 金融高赞",
+      "reason": "2008 次贷危机前夕，几个格格不入的怪咖如何拆穿华尔街百年金融泡沫",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "瘟疫与人",
+      "author": "威廉·麦克尼尔",
+      "category": "history",
+      "source": "豆瓣高分历史经典",
+      "reason": "天花、鼠疫、霍乱如何悄悄改写战争胜负、帝国兴衰与各大洲人口格局",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "寂静的春天",
+      "author": "蕾切尔·卡逊",
+      "category": "science",
+      "source": "豆瓣读书 Top 250 / 环保里程碑",
+      "reason": "一本凭硬核生态证据叫停 DDT 滥用、催生全球现代环保运动的科学警钟",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "论摄影",
+      "author": "苏珊·桑塔格",
+      "category": "design",
+      "source": "豆瓣高分经典",
+      "reason": "相机不只是记录工具，它彻底改写了现代人占有风景、消费苦难与保存记忆的方式",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "科学革命的结构",
+      "author": "托马斯·库恩",
+      "category": "philosophy",
+      "source": "Hacker News 历史高赞 / 豆瓣高分",
+      "reason": "科学进步并不是砖块一块块累加，而是旧世界观撑不住反常证据后发生的剧烈切换",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "银河系漫游指南",
+      "author": "道格拉斯·亚当斯",
+      "category": "literature",
+      "source": "Reddit / Goodreads 常青科幻榜",
+      "reason": "英式荒诞幽默科幻天花板：用笑声拆解官僚、宇宙终极答案与人类自大",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "别闹了，费曼先生",
+      "author": "理查德·费曼",
+      "category": "biography",
+      "source": "Hacker News 历史高赞 / 豆瓣高分",
+      "reason": "诺奖物理学家撬保险箱、打手鼓、画画与追问一切的好奇心人生",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "亲密关系",
+      "author": "罗兰·米勒",
+      "category": "psychology",
+      "source": "豆瓣高分 / 微信读书神作榜",
+      "reason": "甩开情感鸡汤，用扎实实证研究讲透吸引、依恋、冲突修复与长期信任",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "消费社会",
+      "author": "让·鲍德里亚",
+      "category": "economics",
+      "source": "豆瓣社会学高分经典",
+      "reason": "当商品卖的不再是使用功能而是身份符号，现代人的欲望到底是谁造出来的",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "耶路撒冷三千年",
+      "author": "西蒙·蒙蒂菲奥里",
+      "category": "history",
+      "source": "豆瓣读书 Top 250 / Goodreads",
+      "reason": "一座丘陵小城浓缩三大宗教、无数帝国角力与三千年血火交织",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "信息简史",
+      "author": "詹姆斯·格雷克",
+      "category": "science",
+      "source": "Hacker News 历史高赞 / 豆瓣高分",
+      "reason": "从非洲鼓语、电报、摩尔斯码到香农信息论：信息怎样从日常词汇变成宇宙基本量",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "建筑的复杂性与矛盾性",
+      "author": "罗伯特·文丘里",
+      "category": "design",
+      "source": "Goodreads 建筑经典榜",
+      "reason": "向冷冰冰的「少即是多」开炮：为什么丰富、含糊与历史烟火气比绝对极简更耐看",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "道德经",
+      "author": "老子",
+      "category": "philosophy",
+      "source": "豆瓣读书 Top 250",
+      "reason": "五千言里的反直觉智慧：克制过度干预、以柔克刚与看见事物走向反面的转折点",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "卡拉马佐夫兄弟",
+      "author": "费奥多尔·陀思妥耶夫斯基",
+      "category": "literature",
+      "source": "豆瓣读书 Top 250 / Goodreads",
+      "reason": "一桩弑父悬案剖开信仰、理性、欲望与人性的最深处拉扯",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "坚忍号：沙克尔顿的惊世之旅",
+      "author": "阿尔弗雷德·兰辛",
+      "category": "biography",
+      "source": "Reddit / Hacker News 必推纪实",
+      "reason": "1914 年南极冰海沉船，28 名船员漂泊近两年全员生还的极限领导力实录",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "影响力",
+      "author": "罗伯特·西奥迪尼",
+      "category": "psychology",
+      "source": "Hacker News / Goodreads / 豆瓣 Top 250",
+      "reason": "互惠、承诺、从众、稀缺与权威：识破日常消费与谈判里的心理触发按钮",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "国家的视角",
+      "author": "詹姆斯·C·斯科特",
+      "category": "economics",
+      "source": "Hacker News 历史神书 / 豆瓣高分",
+      "reason": "为什么自上而下的「清晰化」宏大改造频频翻车？科学林业、巴西利亚与地方性知识",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "丝绸之路：一部全新的世界史",
+      "author": "彼得·弗兰科潘",
+      "category": "history",
+      "source": "Goodreads / 豆瓣高分",
+      "reason": "把世界史圆心拉回欧亚腹地，沿着丝绸、白银、香料与石油重看大国兴替",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "宇宙",
+      "author": "卡尔·萨根",
+      "category": "science",
+      "source": "Hacker News / Reddit / 豆瓣高分",
+      "reason": "最温柔也最辽阔的天文科普：在暗淡蓝点上仰望星空的科学好奇与人文胸怀",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "认识电影",
+      "author": "路易斯·贾内梯",
+      "category": "design",
+      "source": "豆瓣高分电影入门圣经",
+      "reason": "镜头构图、灯光、剪辑节奏与声音调度：看完立刻换一双专业眼睛看电影",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "苏菲的世界",
+      "author": "乔斯坦·贾德",
+      "category": "philosophy",
+      "source": "豆瓣读书 Top 250",
+      "reason": "借一封封神秘来信把三千年西方哲学史讲成悬疑故事，零门槛建立完整哲学地图",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "看不见的城市",
+      "author": "伊塔洛·卡尔维诺",
+      "category": "literature",
+      "source": "豆瓣高分 / Reddit 文学必推",
+      "reason": "马可·波罗向忽必烈描绘五十五座想象之城，给空间与记忆的诗意体操",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "邓小平时代",
+      "author": "傅高义",
+      "category": "biography",
+      "source": "豆瓣读书 Top 250 / Goodreads",
+      "reason": "还原中国改革开放关键二十年的决策现场、博弈约束与时代转向",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "错把妻子当帽子",
+      "author": "奥利弗·萨克斯",
+      "category": "psychology",
+      "source": "Reddit / Goodreads 医学经典",
+      "reason": "神经科医生笔下离奇又温柔的失认症与记忆病历，重新敬畏人类大脑",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "大转型：我们时代的政治与经济起源",
+      "author": "卡尔·波兰尼",
+      "category": "economics",
+      "source": "豆瓣社科经典 / Five Books",
+      "reason": "土地、劳动与货币变成商品后，市场脱嵌如何一次次触发社会的反向自我保护",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "菊与刀",
+      "author": "鲁思·本尼迪克特",
+      "category": "history",
+      "source": "豆瓣高分人类学与历史经典",
+      "reason": "文化人类学名著：从耻感、恩情与等级秩序拆解日本社会矛盾又极致的行为密码",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "编结香草",
+      "author": "罗宾·沃尔·基默尔",
+      "category": "science",
+      "source": "Reddit r/NonFictionBooks 常青榜 / Goodreads",
+      "reason": "植物学家把生态学与原住民土地智慧揉在一起，重新看见苔藓、枫树与自然互惠",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "平面设计中的网格系统",
+      "author": "约瑟夫·米勒-布罗克曼",
+      "category": "design",
+      "source": "设计师必读 / 瑞士国际排版经典",
+      "reason": "用数学比例和页面网格建立冷静、清晰、呼吸感十足的视觉阅读秩序",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "蒙田随笔集",
+      "author": "米歇尔·德·蒙田",
+      "category": "philosophy",
+      "source": "Five Books / 豆瓣高分人文经典",
+      "reason": "十六世纪退隐庄园里的诚实自剖：人如何坦然面对无知、恐惧、衰老与意见分歧",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "红楼梦",
+      "author": "曹雪芹",
+      "category": "literature",
+      "source": "豆瓣读书 Top 250 榜首",
+      "reason": "中国古典世情小说巅峰，繁华大观园里的家族账本、人情冷暖与盛极而衰",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "史蒂夫·乔布斯传",
+      "author": "沃尔特·艾萨克森",
+      "category": "biography",
+      "source": "Goodreads / 豆瓣高分",
+      "reason": "不滤镜、不神化：偏执脾气、极端审美与产品直觉共存的真实人物样本",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "自卑与超越",
+      "author": "阿尔弗雷德·阿德勒",
+      "category": "psychology",
+      "source": "豆瓣高分心理学经典",
+      "reason": "个体心理学鼻祖谈自卑感如何既是痛点也是动力，以及真实合作的意义",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "金钱心理学",
+      "author": "摩根·豪泽尔",
+      "category": "economics",
+      "source": "Goodreads / Hacker News / 微信读书热榜",
+      "reason": "理财成败很少取决于智商公式，而取决于运气、复利耐心与知道「什么叫够了」",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "罗马人的故事 1：罗马不是一天建成的",
+      "author": "盐野七生",
+      "category": "history",
+      "source": "豆瓣历史高分长青系列",
+      "reason": "意大利中部一个不起眼小城邦，如何靠开放公民权与制度弹性长成地中海帝国",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "无穷的开始",
+      "author": "戴维·多伊奇",
+      "category": "science",
+      "source": "Hacker News 历史最高赞科学思想书",
+      "reason": "量子计算先驱追问「什么叫好解释」，用物理与认识论边界解释人类知识的无限可能",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "阴翳礼赞",
+      "author": "谷崎润一郎",
+      "category": "design",
+      "source": "豆瓣高分东方美学随笔",
+      "reason": "薄薄一本讲透传统和纸、漆器、木建筑与幽暗光影里的东方含蓄之美",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "娱乐至死",
+      "author": "尼尔·波兹曼",
+      "category": "philosophy",
+      "source": "豆瓣读书 Top 250 / Reddit 常青经典",
+      "reason": "当严肃公共讨论全被打包成搞笑秀和碎片刺激，真正杀死思考的不是禁令，而是轻浮娱乐",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "局外人",
+      "author": "阿尔贝·加缪",
+      "category": "literature",
+      "source": "Goodreads / 豆瓣读书 Top 250",
+      "reason": "拒绝配合社会演戏的默尔索：直面荒诞、诚实与群体道德审判的短篇神作",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "切尔诺贝利的祭祷",
+      "author": "S.A. 阿列克谢耶维奇",
+      "category": "biography",
+      "source": "诺奖作品 / Reddit / 豆瓣 Top 250",
+      "reason": "用消防员妻子、士兵与村民的口述史，记录技术灾难背后的普通人代价",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "也许你该找个人聊聊",
+      "author": "洛莉·戈特利布",
+      "category": "psychology",
+      "source": "Goodreads / 豆瓣高分非虚构",
+      "reason": "心理治疗师同时走进另一位治疗师的诊室，用四个真实案例照见普通人困境",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "我的二本学生",
+      "author": "黄灯",
+      "category": "economics",
+      "source": "豆瓣高分 / 微信读书非虚构",
+      "reason": "一线教师十年真实追踪：中国最庞大的普通年轻人如何面对学历、家庭与就业现实",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "枢纽：3000 年的中国",
+      "author": "施展",
+      "category": "history",
+      "source": "微信读书 / 豆瓣高分热议",
+      "reason": "把中原农耕、草原游牧、海洋贸易放进同一张棋盘，重看超大规模文明的演化",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "一个巨大的世界",
+      "author": "埃德·扬",
+      "category": "science",
+      "source": "Goodreads / Reddit 年度最佳科普",
+      "reason": "普利策奖科学记者带你钻进蜜蜂紫外线、蝙蝠回声与章鱼皮肤里的异星感官宇宙",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "如何听懂音乐",
+      "author": "艾伦·科普兰",
+      "category": "design",
+      "source": "Goodreads / Five Books 音乐必读",
+      "reason": "作曲大师手把手带外行听懂节奏、旋律、和声与交响结构，告别只会说「好听」",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "有限与无限的游戏",
+      "author": "詹姆斯·卡斯",
+      "category": "philosophy",
+      "source": "Hacker News 历史高赞 / 微信读书高分",
+      "reason": "有限游戏为了分出赢家画句号，无限游戏为了不断改写边界、把牌局一直玩下去",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "你一生的故事",
+      "author": "特德·姜",
+      "category": "literature",
+      "source": "Hacker News / Reddit / 豆瓣高分",
+      "reason": "语言如何重塑时间感知与宿命感：极克制也极震撼的硬核中短篇科幻集",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "打开一颗心",
+      "author": "斯蒂芬·韦斯塔比",
+      "category": "biography",
+      "source": "豆瓣高分 / 微信读书非虚构榜",
+      "reason": "顶尖心外科医生一万台手术台上的生死抉择、失败创伤与医学边界",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "象与骑象人",
+      "author": "乔纳森·海特",
+      "category": "psychology",
+      "source": "Hacker News / Reddit 推荐",
+      "reason": "把理性比作骑手、直觉与情绪比作大象，看清人为什么明明懂道理却改不了",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "扫地出门：美国城市的贫穷与暴利",
+      "author": "马修·德斯蒙德",
+      "category": "economics",
+      "source": "普利策奖 / Reddit / 豆瓣高分",
+      "reason": "贴身记录密尔沃基房东与租客的日常，看见租房驱逐如何把底层家庭锁死在贫困里",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "棉花帝国：一部资本主义全球史",
+      "author": "斯文·贝克特",
+      "category": "history",
+      "source": "Five Books / 豆瓣历史高分",
+      "reason": "一朵棉花串起殖民扩张、种植园、曼彻斯特织布机与现代全球化制造",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "费马大定理",
+      "author": "西蒙·辛格",
+      "category": "science",
+      "source": "Hacker News / 豆瓣高分数学史",
+      "reason": "写得像悬疑小说：安德鲁·怀尔斯在阁楼闭关七年攻克困扰数学界 358 年的谜题",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "幸福的建筑",
+      "author": "阿兰·德波顿",
+      "category": "design",
+      "source": "豆瓣高分空间随笔",
+      "reason": "我们为什么会被一扇窗、一面砖墙或一座礼拜堂安抚？建筑与人类情绪的对话",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "庄子",
+      "author": "庄周",
+      "category": "philosophy",
+      "source": "豆瓣高分中国古典哲学",
+      "reason": "逍遥游、庖丁解牛与齐物论：用极富想象力的寓言把人从功名尺子和非黑即白里松绑",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "额尔古纳河右岸",
+      "author": "迟子建",
+      "category": "literature",
+      "source": "豆瓣高分 / 微信读书神作榜",
+      "reason": "大兴安岭鄂温克族百年迁徙史诗，保留山林、驯鹿与现代文明碰撞的温度",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "成为",
+      "author": "米歇尔·奥巴马",
+      "category": "biography",
+      "source": "Goodreads 千万级高分回忆录",
+      "reason": "芝加哥南区普通女孩走进白宫的真实成长、自我怀疑与公共身份张力",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "蛤蟆先生去看心理医生",
+      "author": "罗伯特·戴博德",
+      "category": "psychology",
+      "source": "微信读书神作榜 / 豆瓣高分",
+      "reason": "借童话对话拆解「儿童/父母/成人」三种自我状态，温和好读的情绪自检课",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "集装箱改变世界",
+      "author": "马克·莱文森",
+      "category": "economics",
+      "source": "Hacker News / Five Books 商业史推荐",
+      "reason": "一只标准化铁盒子如何把航运成本打穿，彻底改写全球港口、工厂与供应链版图",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "冷战：一部全球史",
+      "author": "文安立",
+      "category": "history",
+      "source": "豆瓣高分世界史",
+      "reason": "跳出美苏双雄对峙的老剧本，看冷战几十年如何深刻改写亚非拉普通国家的命运",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "大灭绝时代",
+      "author": "伊丽莎白·科尔伯特",
+      "category": "science",
+      "source": "普利策奖 / Goodreads / 豆瓣高分",
+      "reason": "跟着地质学家与生态学者去巴拿马雨林和大堡礁现场，看地球正在发生的第六次物种大灭绝",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "民艺四十年",
+      "author": "柳宗悦",
+      "category": "design",
+      "source": "豆瓣设计高分经典",
+      "reason": "走出天价签名艺术品，在无名匠人做的粗瓷碗、土布与木凳里看见「日用之美」",
+      "addedAt": "2026-12-21"
+    },
+    {
+      "title": "通往奴役之路",
+      "author": "弗里德里希·哈耶克",
+      "category": "philosophy",
+      "source": "Hacker News / Five Books 政治经济哲学",
+      "reason": "在一个知识高度分散在千万普通人脑中的世界里，试图包办一切的全能计划为何注定失灵",
       "addedAt": "2026-12-21"
     }
   ]
